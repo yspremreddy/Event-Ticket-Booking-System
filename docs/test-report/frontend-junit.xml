@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="86" failures="0" errors="0" time="7.35001204">
+    <testsuite name="src/App.test.tsx" timestamp="2026-12-12T17:54:33.524Z" hostname="localhost" tests="1" failures="0" errors="0" skipped="0" time="0.106420167">
+        <testcase classname="src/App.test.tsx" name="anonymous visitors land on the login page" time="0.101652541">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/api/client.test.ts" timestamp="2026-12-12T17:54:33.525Z" hostname="localhost" tests="11" failures="0" errors="0" skipped="0" time="0.188707375">
+        <testcase classname="src/api/client.test.ts" name="apiRequest &gt; sends the stored bearer token" time="0.076872666">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="apiRequest &gt; sends no Authorization header when logged out" time="0.003592333">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="apiRequest &gt; sends JSON bodies and parses JSON responses" time="0.032818334">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="apiRequest &gt; returns undefined for 204 No Content" time="0.005333959">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="errors &gt; turns the API error body into an ApiError" time="0.007997666">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="errors &gt; exposes validation errors per field" time="0.004454542">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="errors &gt; copes with non-JSON error responses" time="0.002340958">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="errors &gt; reports network failures clearly" time="0.002912542">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="errors &gt; notifies the unauthorized listener when a sent token is rejected" time="0.030871958">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="errors &gt; does not treat a failed login (no token sent) as a session expiry" time="0.009029709">
+        </testcase>
+        <testcase classname="src/api/client.test.ts" name="tokenStore &gt; persists the token in localStorage" time="0.000418708">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/api/endpoints.test.ts" timestamp="2026-12-12T17:54:33.526Z" hostname="localhost" tests="3" failures="0" errors="0" skipped="0" time="0.057925666">
+        <testcase classname="src/api/endpoints.test.ts" name="api.events.find &gt; lists upcoming events when no filter is active" time="0.040833875">
+        </testcase>
+        <testcase classname="src/api/endpoints.test.ts" name="api.events.find &gt; searches with query params when filters are active" time="0.003960709">
+        </testcase>
+        <testcase classname="src/api/endpoints.test.ts" name="api.bookings &gt; books tickets with the ticket count in the body" time="0.005743">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/auth/auth.test.tsx" timestamp="2026-12-12T17:54:33.526Z" hostname="localhost" tests="17" failures="0" errors="0" skipped="0" time="1.569931166">
+        <testcase classname="src/auth/auth.test.tsx" name="login &gt; logs in and lands on the events dashboard" time="0.511246917">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="login &gt; shows the API error for bad credentials" time="0.189947333">
+            <system-err>
+[MSW] Error: intercepted a request without a matching request handler:
+
+  • GET /api/events
+
+If you still wish to intercept this unhandled request, please create a request handler for it.
+Read more: https://mswjs.io/docs/http/intercepting-requests
+
+            </system-err>
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="login &gt; links to registration" time="0.011994458">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="registration &gt; checks the form in the browser before calling the API" time="0.075596167">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="registration &gt; creates the account, logs in and opens the dashboard" time="0.233106459">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="registration &gt; shows field errors returned by the API" time="0.191496583">
+            <system-err>
+[MSW] Error: intercepted a request without a matching request handler:
+
+  • GET /api/events
+
+If you still wish to intercept this unhandled request, please create a request handler for it.
+Read more: https://mswjs.io/docs/http/intercepting-requests
+
+            </system-err>
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="registration &gt; shows a conflict message for an email that is already registered" time="0.176644875">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="sessions and route protection &gt; restores the session from a stored token" time="0.01356125">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="sessions and route protection &gt; sends anonymous visitors to login, then back to where they were going" time="0.1012595">
+            <system-err>
+[MSW] Error: intercepted a request without a matching request handler:
+
+  • GET /api/events
+
+If you still wish to intercept this unhandled request, please create a request handler for it.
+Read more: https://mswjs.io/docs/http/intercepting-requests
+
+            </system-err>
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="sessions and route protection &gt; treats an expired stored token as logged out" time="0.006847">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="sessions and route protection &gt; redirects logged-in users away from the login page" time="0.006662875">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="sessions and route protection &gt; logs out" time="0.017947167">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="admin access &gt; shows the admin link only to admins" time="0.006981583">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="admin access &gt; hides the admin link from regular users" time="0.007101125">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="admin access &gt; blocks regular users from the admin page" time="0.005699791">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="unknown routes &gt; shows a not-found page" time="0.005069084">
+        </testcase>
+        <testcase classname="src/auth/auth.test.tsx" name="branding &gt; gives every logo its own gradient so none renders blank" time="0.003018542">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/components/BookingDialog.test.tsx" timestamp="2026-12-12T17:54:33.528Z" hostname="localhost" tests="6" failures="0" errors="0" skipped="0" time="0.834860375">
+        <testcase classname="src/components/BookingDialog.test.tsx" name="booking dialog &gt; starts at one ticket and shows the total" time="0.384933708">
+        </testcase>
+        <testcase classname="src/components/BookingDialog.test.tsx" name="booking dialog &gt; steps between 1 and the seats available, updating the total" time="0.109352667">
+        </testcase>
+        <testcase classname="src/components/BookingDialog.test.tsx" name="booking dialog &gt; blocks a typed ticket count outside the allowed range" time="0.071398458">
+        </testcase>
+        <testcase classname="src/components/BookingDialog.test.tsx" name="booking dialog &gt; books the chosen tickets, confirms with a toast and refreshes seats" time="0.124199416">
+        </testcase>
+        <testcase classname="src/components/BookingDialog.test.tsx" name="booking dialog &gt; shows the API error inside the dialog" time="0.056258667">
+        </testcase>
+        <testcase classname="src/components/BookingDialog.test.tsx" name="booking dialog &gt; closes with Cancel or Escape without booking" time="0.079019292">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/events.test.ts" timestamp="2026-12-12T17:54:33.528Z" hostname="localhost" tests="6" failures="0" errors="0" skipped="0" time="0.007215959">
+        <testcase classname="src/lib/events.test.ts" name="bookability &gt; allows booking an upcoming event with seats left" time="0.001421917">
+        </testcase>
+        <testcase classname="src/lib/events.test.ts" name="bookability &gt; blocks a sold-out event" time="0.0001965">
+        </testcase>
+        <testcase classname="src/lib/events.test.ts" name="bookability &gt; blocks an event that has started" time="0.000151792">
+        </testcase>
+        <testcase classname="src/lib/events.test.ts" name="bookability &gt; reports &quot;started&quot; before &quot;sold out&quot; when both apply" time="0.00038325">
+        </testcase>
+        <testcase classname="src/lib/events.test.ts" name="maxTicketsFor &gt; is the number of seats left" time="0.000081583">
+        </testcase>
+        <testcase classname="src/lib/events.test.ts" name="maxTicketsFor &gt; is capped at the per-booking limit the API enforces" time="0.0000955">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/filters.test.ts" timestamp="2026-12-12T17:54:33.529Z" hostname="localhost" tests="5" failures="0" errors="0" skipped="0" time="0.008792291">
+        <testcase classname="src/lib/filters.test.ts" name="hasActiveFilters &gt; is false for empty filters, including whitespace-only text" time="0.001551167">
+        </testcase>
+        <testcase classname="src/lib/filters.test.ts" name="hasActiveFilters &gt; is true when any filter is set" time="0.000235667">
+        </testcase>
+        <testcase classname="src/lib/filters.test.ts" name="toSearchParams &gt; omits unset filters and trims text" time="0.00019325">
+        </testcase>
+        <testcase classname="src/lib/filters.test.ts" name="toSearchParams &gt; maps prices to min_price / max_price" time="0.000748">
+        </testcase>
+        <testcase classname="src/lib/filters.test.ts" name="toSearchParams &gt; expands a local date range to the start of the first day and end of the last day" time="0.000110792">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/format.test.ts" timestamp="2026-12-12T17:54:33.529Z" hostname="localhost" tests="6" failures="0" errors="0" skipped="0" time="0.007968459">
+        <testcase classname="src/lib/format.test.ts" name="formatPrice &gt; formats rupees with two decimals" time="0.001426292">
+        </testcase>
+        <testcase classname="src/lib/format.test.ts" name="formatPrice &gt; shows zero as Free" time="0.000446583">
+        </testcase>
+        <testcase classname="src/lib/format.test.ts" name="formatDateTime &gt; renders a readable local date and time" time="0.000206333">
+        </testcase>
+        <testcase classname="src/lib/format.test.ts" name="datetime-local conversion &gt; turns an API instant into a datetime-local value in local time" time="0.000570167">
+        </testcase>
+        <testcase classname="src/lib/format.test.ts" name="datetime-local conversion &gt; turns a datetime-local value back into a UTC ISO instant" time="0.000089167">
+        </testcase>
+        <testcase classname="src/lib/format.test.ts" name="formatSeats &gt; pluralises and groups digits" time="0.000228834">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/pages/AdminEventsPage.test.tsx" timestamp="2026-12-12T17:54:33.529Z" hostname="localhost" tests="11" failures="0" errors="0" skipped="0" time="1.431120208">
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="event list &gt; shows every upcoming event with its admin actions" time="0.320929417">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="event list &gt; says &quot;1 seat&quot; for a single remaining seat" time="0.049651375">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="event list &gt; summarises the catalogue at a glance" time="0.029078875">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="event list &gt; has an empty state" time="0.027884666">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="creating an event &gt; submits the form as an API payload and refreshes the list" time="0.42310475">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="creating an event &gt; shows a duplicate-code conflict" time="0.222043708">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="creating an event &gt; shows API validation errors next to the fields" time="0.160923333">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="editing an event &gt; pre-fills the form and sends only the changed fields" time="0.065052334">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="adding seats &gt; adds the requested number of seats" time="0.054012292">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="deleting an event &gt; deletes after confirmation" time="0.039482833">
+        </testcase>
+        <testcase classname="src/pages/AdminEventsPage.test.tsx" name="deleting an event &gt; explains when an event with bookings cannot be deleted" time="0.029902042">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/pages/EventsPage.test.tsx" timestamp="2026-12-12T17:54:33.530Z" hostname="localhost" tests="11" failures="0" errors="0" skipped="0" time="2.416786291">
+        <testcase classname="src/pages/EventsPage.test.tsx" name="listing &gt; shows each upcoming event as a card" time="0.318037667">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="listing &gt; highlights events that are nearly sold out" time="0.040629083">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="listing &gt; shows an empty state when nothing is scheduled" time="0.048373125">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="listing &gt; shows an error with a retry button when loading fails" time="0.119138792">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="Book button &gt; is enabled for an upcoming event with seats" time="0.035074">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="Book button &gt; is disabled and labelled when the event is sold out" time="0.02966125">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="Book button &gt; is disabled and labelled when the event has started" time="0.029371625">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="search and filters &gt; searches by text as the user types" time="0.3809545">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="search and filters &gt; filters by category with toggle chips" time="0.323900708">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="search and filters &gt; filters by date and price range" time="0.3800255">
+        </testcase>
+        <testcase classname="src/pages/EventsPage.test.tsx" name="search and filters &gt; says when nothing matches and can clear the filters" time="0.701909791">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/pages/MyBookingsPage.test.tsx" timestamp="2026-12-12T17:54:33.531Z" hostname="localhost" tests="9" failures="0" errors="0" skipped="0" time="0.720284083">
+        <testcase classname="src/pages/MyBookingsPage.test.tsx" name="my bookings &gt; lists each booking with its details" time="0.233882459">
+        </testcase>
+        <testcase classname="src/pages/MyBookingsPage.test.tsx" name="my bookings &gt; groups upcoming bookings apart from past and cancelled ones" time="0.088785958">
+        </testcase>
+        <testcase classname="src/pages/MyBookingsPage.test.tsx" name="my bookings &gt; offers Cancel only on bookings that can still be cancelled" time="0.057414459">
+        </testcase>
+        <testcase classname="src/pages/MyBookingsPage.test.tsx" name="my bookings &gt; cancels a booking after confirmation" time="0.117368709">
+        </testcase>
+        <testcase classname="src/pages/MyBookingsPage.test.tsx" name="my bookings &gt; keeps the booking when the user backs out" time="0.062682792">
+        </testcase>
+        <testcase classname="src/pages/MyBookingsPage.test.tsx" name="my bookings &gt; shows why a cancellation failed" time="0.07763075">
+        </testcase>
+        <testcase classname="src/pages/MyBookingsPage.test.tsx" name="my bookings &gt; has an empty state that points to the events" time="0.02236825">
+        </testcase>
+        <testcase classname="src/pages/MyBookingsPage.test.tsx" name="my bookings &gt; shows an error with retry when loading fails" time="0.030116708">
+        </testcase>
+        <testcase classname="src/pages/MyBookingsPage.test.tsx" name="my bookings &gt; lists upcoming bookings by event date, soonest first" time="0.023985458">
+        </testcase>
+    </testsuite>
+</testsuites>

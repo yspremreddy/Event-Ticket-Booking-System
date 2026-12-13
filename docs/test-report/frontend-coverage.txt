@@ -1,0 +1,76 @@
+
+ RUN  v5.1.2 frontend
+      Coverage enabled with v8
+
+ ✓ src/api/client.test.ts (11 tests) 189ms
+ ✓ src/App.test.tsx (1 test) 106ms
+ ✓ src/pages/MyBookingsPage.test.tsx (9 tests) 720ms
+ ✓ src/components/BookingDialog.test.tsx (6 tests) 835ms
+   ✓ booking dialog (6)
+     ✓ starts at one ticket and shows the total 385ms
+ ✓ src/lib/filters.test.ts (5 tests) 9ms
+ ✓ src/api/endpoints.test.ts (3 tests) 58ms
+ ✓ src/lib/format.test.ts (6 tests) 8ms
+ ✓ src/lib/events.test.ts (6 tests) 7ms
+ ✓ src/pages/AdminEventsPage.test.tsx (11 tests) 1431ms
+   ✓ event list (4)
+     ✓ shows every upcoming event with its admin actions 321ms
+   ✓ creating an event (3)
+     ✓ submits the form as an API payload and refreshes the list 423ms
+ ✓ src/auth/auth.test.tsx (17 tests) 1570ms
+   ✓ login (3)
+     ✓ logs in and lands on the events dashboard 511ms
+ ✓ src/pages/EventsPage.test.tsx (11 tests) 2417ms
+   ✓ listing (4)
+     ✓ shows each upcoming event as a card 318ms
+   ✓ search and filters (4)
+     ✓ searches by text as the user types 381ms
+     ✓ filters by category with toggle chips 324ms
+     ✓ filters by date and price range 380ms
+     ✓ says when nothing matches and can clear the filters 702ms
+
+ Test Files  11 passed (11)
+      Tests  86 passed (86)
+   Start at  23:24:29
+   Duration  3.71s (tests 44%, environment 34%, setup 11%, import 7%, transform 2%, worker 2%)
+
+Environment  jsdom was created 11 times · 5.63s total, 34% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+JUNIT report written to docs/test-report/frontend-junit.xml
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   95.47 |    91.94 |   93.01 |   97.61 |                   
+ src/api           |     100 |    97.05 |     100 |     100 |                   
+  client.ts        |     100 |    96.87 |     100 |     100 | 90                
+ src/auth          |   98.03 |    95.45 |     100 |     100 |                   
+  auth-context.ts  |      80 |       50 |     100 |     100 | 23                
+ src/components    |   92.22 |    88.82 |   88.23 |    96.2 |                   
+  ...atsDialog.tsx |   81.25 |    77.77 |     100 |   86.66 | 29-30             
+  BookingCard.tsx  |     100 |    92.85 |     100 |     100 | 67                
+  ...ingDialog.tsx |    91.3 |    90.47 |   83.33 |   95.23 | 72                
+  EventFilters.tsx |   88.23 |    94.44 |   83.33 |   85.71 | 108-120           
+  ...ormDialog.tsx |   97.43 |    87.09 |     100 |     100 | 85-102            
+  Toast.tsx        |   72.22 |       60 |      50 |   91.66 | 50                
+  toast-context.ts |      80 |       50 |     100 |     100 | 13                
+  ui.tsx           |     100 |    85.71 |     100 |     100 | 93-105,117-120    
+ src/hooks         |   96.55 |    91.66 |     100 |     100 |                   
+  useAsync.ts      |   95.45 |     90.9 |     100 |     100 | 30                
+ src/lib           |   97.72 |    94.11 |     100 |   97.22 |                   
+  errors.ts        |   66.66 |       50 |     100 |      50 | 6                 
+ src/pages         |   95.96 |       95 |   90.19 |   97.24 |                   
+  ...ventsPage.tsx |    87.5 |       95 |   80.95 |    93.1 | 162,170           
+  EventsPage.tsx   |   94.73 |    96.29 |   85.71 |   94.44 | 86                
+  ...kingsPage.tsx |     100 |    94.11 |     100 |     100 | 100               
+  RegisterPage.tsx |     100 |    92.85 |     100 |     100 | 42                
+-------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 95.47% ( 464/486 )
+Branches     : 91.94% ( 308/335 )
+Functions    : 93.01% ( 173/186 )
+Lines        : 97.61% ( 410/420 )
+================================================================================

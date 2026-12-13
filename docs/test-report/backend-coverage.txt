@@ -1,0 +1,21 @@
+........................................................................ [ 36%]
+........................................................................ [ 72%]
+..............................s.s.s...................                   [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.12.4-final-0 _______________
+
+Name                     Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------
+app/cli.py                  53      0      2      1    98%   47->49
+app/services/events.py      60      1     18      1    97%   96
+--------------------------------------------------------------------
+TOTAL                      786      1     94      2    99%
+
+33 files skipped due to complete coverage.
+Required test coverage of 90% reached. Total coverage: 99.66%
+- Generated html report: file://docs/test-report/backend-tests.html -
+=========================== short test summary info ============================
+SKIPPED [1] tests/integration/test_booking_concurrency.py:105: set TEST_POSTGRES_URL to run against PostgreSQL
+SKIPPED [1] tests/integration/test_booking_concurrency.py:114: set TEST_POSTGRES_URL to run against PostgreSQL
+SKIPPED [1] tests/integration/test_booking_concurrency.py:146: set TEST_POSTGRES_URL to run against PostgreSQL
+195 passed, 3 skipped in 8.84s
